@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Verse of the Day</title>
+    <link>https://www.bible.com/verse-of-the-day</link>
+    <description>Daily Bible verse for inspiration and reflection.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 06 Jan 2026 09:00:00 GMT</lastBuildDate>
+    <generator>iFlash Idiomas RSS Generator</generator>
+
+    <item>
+      <title>Isaiah 60:1</title>
+      <description>
+        <![CDATA[
+        Arise, shine, for your light has come,
+        and the glory of the LORD has risen upon you.
+        ]]>
+      </description>
+      <link>https://www.bible.com/bible/59/ISA.60.1</link>
+      <guid isPermaLink="false">isaiah-60-1-2026-01-06</guid>
+      <pubDate>Mon, 06 Jan 2026 09:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>
